@@ -281,7 +281,6 @@ class ConfigManager:
         else:
             logger.log_info(f"ROMs path: {roms_path}")
 
-
         return ScraperConfig(
             roms_path=roms_path,
             roms_paths=roms_paths,
