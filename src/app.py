@@ -82,6 +82,7 @@ class RomsData:
         self.preview_dir = Path(system_config["preview"])
         self.synopsis_dir = Path(system_config["synopsis"])
         self.video_dir = Path(system_config["video"])
+        self.grid_dir = Path(system_config["grid"])
 
 
 class App:
@@ -1745,6 +1746,9 @@ class App:
             )
             destination = roms_data.box_dir / f"{rom.name}.png"
             self._save_file_to_disk(processed_box, destination)
+
+        if self.config.grid_enabled and scraped_box:
+            destination = roms_data.grid_dir / f"{rom.name}.png"
 
         if scraped_preview:
             processed_preview = image_processor.process_image_with_mask(

@@ -13,7 +13,7 @@ SD2_PATHS = [
 ]
 
 BACKUP_DIR_NAME = "MUOS/backup/artie"
-MEDIA_TYPES = ("box", "preview", "synopsis")
+MEDIA_TYPES = ("box", "preview", "grid", "synopsis")
 
 
 def find_sd2() -> Optional[Path]:

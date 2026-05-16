@@ -45,6 +45,7 @@ class ScraperConfig:
     # Feature flags
     box_enabled: bool
     preview_enabled: bool
+    grid_enabled: bool
     synopsis_enabled: bool
     video_enabled: bool
     show_scraped_roms: bool
@@ -280,6 +281,7 @@ class ConfigManager:
         else:
             logger.log_info(f"ROMs path: {roms_path}")
 
+
         return ScraperConfig(
             roms_path=roms_path,
             roms_paths=roms_paths,
@@ -290,6 +292,7 @@ class ConfigManager:
             password=s.get("password", ""),
             box_enabled=s.get("box_enabled", True),
             preview_enabled=s.get("preview_enabled", True),
+            grid_enabled=s.get("grid_enabled", False),
             synopsis_enabled=s.get("synopsis_enabled", True),
             video_enabled=s.get("video_enabled", False),
             show_scraped_roms=s.get("show_scraped_roms", True),

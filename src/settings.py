@@ -61,6 +61,9 @@ SETTINGS_DEFS: List[Tuple[str, str, str, str, dict]] = [
         "choice",
         {"options": ["mixrbv2", "mixrbv1", "box-2D", "box-3D"]},
     ),
+    (
+        "Media", "grid_enabled", "Grid Art", "toggle", {}
+    ),
     ("Media", "box_mask", "Box Mask", "toggle", {}),
     (
         "Media",

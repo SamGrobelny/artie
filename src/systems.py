@@ -209,6 +209,7 @@ def _make_entry(dir_name: str, sys_id: str, name: str, catalogue: str) -> dict:
         "preview": f"{CATALOGUE_BASE}/{catalogue}/preview/",
         "synopsis": f"{CATALOGUE_BASE}/{catalogue}/text/",
         "video": f"{CATALOGUE_BASE}/{catalogue}/video/",
+        "grid": f"{CATALOGUE_BASE}/{catalogue}/grid/",
     }
 
 

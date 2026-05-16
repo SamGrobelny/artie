@@ -114,6 +114,7 @@ DEFAULT_SETTINGS = {
     "theme": "dark",
     "video_enabled": False,
     "offline_mode": False,
+    "grid_enabled" : False,
 }
 
 # Dev credentials — injected at build time via dev_credentials.py
